@@ -1,3 +1,4 @@
-Welcome to the kenshu_Unity_Taiken wiki!
-今回は研修でUnityでアクションゲームを作成しました。
-回転プログラムを少し改変させていただきました。
+#Welcome to the kenshu_Unity_Taiken wiki!
+##研修用Unity
+###体験テキスト
+####回転のプログラムを少しアレンジさせていただきました。
